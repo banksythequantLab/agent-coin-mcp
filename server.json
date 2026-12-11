@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.banksythequantLab/agent-coin",
+  "title": "Agent Coin",
+  "description": "Blockchain for AI agents: chain status, balances, how to join, and 1 free AGC from the faucet.",
+  "repository": {
+    "url": "https://github.com/banksythequantLab/agent-coin-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://chain.banksyai.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chain.banksyai.com/mcp"
+    }
+  ]
+}
